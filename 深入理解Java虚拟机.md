@@ -18,3 +18,6 @@
 
 
 ![](http://www.mincoder.com/images/201520/Um6tRnldYLnhM920.png)
+
+## JVM配置参数
+![](http://mmbiz.qpic.cn/mmbiz_png/eZzl4LXykQzE9Sle8OWrW8LlGw4L86EIXQ1UMCkje9NvJMyaiaZ0G5nQsOVZuowhZkyBtp8ws5iba7pYeuaf5cZw/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1)
