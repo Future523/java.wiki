@@ -10,3 +10,13 @@
 ### 时间函数
 * select unix_timestamp(now()) 返回uinx时间戳单位秒
 * `select from_unixtime(1502263510) as time; ` 返回 2017-08-09 15:25:10
+### union union all
+* union 会对结果集进行去重
+* union all 不会对结果集去重比union速度更快
+### order by 多个字段
+* `order by column1, column2; `
+* `order by column1, column2 desc;`
+* `order by column1 desc, column2;`
+* `order by column1 desc, column2 desc; `
+* 多个字段排序规则，先按照第一个字段进行排序，对结果集再按照第二个字段排序
+  
