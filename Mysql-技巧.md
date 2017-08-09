@@ -10,6 +10,7 @@
 ### 时间函数
 * select unix_timestamp(now()) 返回uinx时间戳单位秒
 * `select from_unixtime(1502263510) as time; ` 返回 2017-08-09 15:25:10
+* `select DATE(now()) as time;` 返回  2017-08-09
 ### union union all
 * union 会对结果集进行去重
 * union all 不会对结果集去重比union速度更快
