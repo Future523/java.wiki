@@ -20,4 +20,6 @@
 * `order by column1 desc, column2;`
 * `order by column1 desc, column2 desc; `
 * 多个字段排序规则，先按照第一个字段进行排序，对结果集再按照第二个字段排序
-  
+### if 函数
+格式：IF(Condition,A,B)
+意义：当Condition为TRUE时，返回A；当Condition为FALSE时，返回B。
