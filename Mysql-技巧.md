@@ -8,8 +8,8 @@
 * count(distinct name) 计算name去重后总数
 * distinct 必须放在查询的首位，例如：`select distinct name, id from A`
 ### 时间函数
-* select unix_timestamp(now()) 返回uinx时间戳单位秒
-* `select from_unixtime(1502263510) as time; ` 返回 2017-08-09 15:25:10
+* `select unix_timestamp(now());` 返回 uinx 时间戳单位秒
+* `select from_unixtime(1502263510) as time;` 返回 2017-08-09 15:25:10
 * `select DATE(now()) as time;` 返回  2017-08-09
 ### union union all
 * union 会对结果集进行去重
