@@ -8,7 +8,7 @@
 
 ## 线程安全的懒汉模式
 ### 双检索机制:
-`public class Singleton{\n
+`public class Singleton{ /n
      private static volatile Singleton singleton= null;
      private Singleton(){}
      public static Singleton getSingleton(){
