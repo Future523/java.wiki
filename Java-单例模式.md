@@ -8,20 +8,20 @@
 
 ## 线程安全的懒汉模式
 ### 双检索机制:
-`public class Singleton{`
-     `private static volatile Singleton singleton= null;`
-     `private Singleton(){}`
-     `public static Singleton getSingleton(){`
-          `if(singleton== null){               // single check`
-               `synchronized (Singleton.class){`
-                   `if(singleton== null){      // double check`
-                        `singleton = new Singleton();  `
-                   `}`
-               `} `
-          `}`
-          `return singleton;`
-     `}`
-`}`
+`public class Singleton{
+     private static volatile Singleton singleton= null;
+     private Singleton(){}
+     public static Singleton getSingleton(){
+          if(singleton== null){               // single check
+               synchronized (Singleton.class){
+                   if(singleton== null){      // double check
+                        singleton = new Singleton();  
+                   }
+               }
+          }
+          return singleton;
+     }
+}`
 ### 为什么在同步块还要再去判断检查？
 * 如果两个线程同时进入同步代码块之外，A执行完同步代码块 singleton已经实例化，B再去执行同步代码块如果不判断是否为空则又会实例化singleton对象
 ### 为什么要用 volatile修饰 singleton？ 
