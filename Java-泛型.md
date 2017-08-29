@@ -32,9 +32,10 @@ T代表某一固定类型，容器里只能存放一种类型即T为string则Lis
 
 # `<? super T>`和`<? extend T>`
 
-`<? super T>`<br>   
+`<? super T>`
  一个能放T及T基类的容器，赋值T的派生类容器时会编译出错，但是可以在T的容器里塞入T的派生类对象，然后将T容器赋值给容器`<? super T>`<br>
-`<? extend T>`<br>  
+
+`<? extend T>`
  一个能放T及T派生类的容器，赋值T的基类容器时会编译出错，但是可以在T的容器里塞入T的派生类对象，然后将T容器赋值给容器`<? extend T>`<br>
 
 参考代码：Generic
