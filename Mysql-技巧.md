@@ -24,3 +24,5 @@
 * 格式：IF(Condition,A,B)
 * 意义：当Condition为TRUE时，返回A；当Condition为FALSE时，返回B。
 * 示例：`update t_tuan_address set isDefault =(if(addressId=352,1,0)) where uid=10042` 根据判断条件同一字段set不同值
+### update 结果集
+* `update table_a inner join (select * from table_b) as c on table_a.id =c.id  set table_a.name = c.name`
